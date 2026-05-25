@@ -1,0 +1,6 @@
+{
+  "name": "OS Security Defender",
+  "description": "Un juego interactivo multijugador sobre la seguridad en sistemas operativos con misiones tácticas, tablas de posiciones en tiempo real y asistencia por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

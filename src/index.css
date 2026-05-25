@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-cyber-black: #0a0f1d;
+  --color-cyber-dark: #121829;
+  --color-cyber-gray: #1e293b;
+  --color-cyber-green: #10b981;
+  --color-cyber-cyan: #06b6d4;
+  --color-cyber-red: #ef4444;
+}
+
+body {
+  background-color: var(--color-cyber-black);
+  color: #f8fafc;
+  font-family: var(--font-sans);
+}
+
+/* Custom terminal scanlines overlay effect */
+.terminal-glow {
+  text-shadow: 0 0 10px rgba(6, 182, 212, 0.4);
+}
+
+.terminal-glow-green {
+  text-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cyber-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-cyber-gray);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cyber-cyan);
+}
